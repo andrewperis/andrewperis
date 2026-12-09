@@ -1,50 +1,11 @@
 # Andrew Peris
-Platform & cloud engineering leader focused on DevEx, system reliability, and scalable architecture. Builder of pragmatic systems, AI-augmented engineering workflows, and tools that make developers faster.
 
----
+I lead data engineering for Burger King U.S. & Canada at Restaurant Brands International. My work spans data platforms, ML engineering, and MLOps, with a focus on making data reliable and models easier to deploy and operate.
 
-## What I'm focused on
-- Platform engineering and developer experience (DevEx)
-- Scalable cloud architecture across AWS, Azure, and OCI
-- AI-augmented engineering workflows and productivity
-- Building simple, reliable systems that scale
+Before RBI, I led engineering and solutions architecture at Driven Brands, Derive Systems, and Telular. That work ranged from connected-device platforms to enterprise integrations and cloud modernization. It taught me to pay as much attention to what happens after launch as to what it takes to ship.
 
----
+I care about how quickly teams can deliver a change, how often it breaks something, and how quickly they can recover. I use AI tools where they help, and I measure the workflow before assuming they’ve made it better.
 
-## Current projects
-- **AI Agent Time Tracker**
-  Measuring AI usage and engineering productivity through structured metrics and insights.
+**Public project:** [Agent Time Tracker](https://github.com/andrewperis/agent-time-tracker) is a small Git-hook and API toolkit for tracking time across developer and agent workflows.
 
----
-
-## How I think
-- Simplicity beats over-engineering
-- Measure what matters
-- Build systems teams can actually operate
-- Use AI to enhance-not replace-engineering discipline
-
----
-
-## Connect
-- LinkedIn: https://linkedin.com/in/andrewperis
-
-
-<!--
-## Some of my GitHub Stats
-<p align=left> <img src=https://komarev.com/ghpvc/?username=andrewperis alt=andrewperis /> </p>
-
-![andrewperis status](https://github-readme-stats.vercel.app/api?username=andrewperis&include_all_commits=true&count_private=true&show_icons=true&theme=dark "andrewperis stats")
-
-**andrewperis/andrewperis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Connect on LinkedIn](https://linkedin.com/in/andrewperis)
